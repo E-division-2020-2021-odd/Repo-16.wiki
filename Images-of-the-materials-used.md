@@ -1,6 +1,6 @@
-# Arduino Nano
+# Arduino Mega
 
 
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/A/0/A000005_featured_2.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8_-eqJDMEibADbDsSVCq_u6QGIw4-7Pprjg&usqp=CAU)
 
           Fig(1)

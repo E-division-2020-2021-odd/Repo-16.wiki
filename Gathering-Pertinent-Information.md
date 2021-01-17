@@ -1,0 +1,40 @@
+# NEED STATEMENT.
+
+## COVID SEVA BOT:-
+### INTRODUCTION: BOT MEANS (short for"ROBOT") is an automated program that runs over the internet some bots run automatically while others only excute commands when they recive specific input but some common examples are,
+             1] Web crawlers
+             2] chat room bots 
+             3] Malicious bots
+             4] covid seva bots 
+
+HISTORY:-   * The first bot is invented  by the Professor "JOSEPH WEIZENBAUM" who was born in  BERLIN ,GERMANY.
+            * The first chat bot developed is "ELIZA" in the 1960's.
+            * The other popular chat bots were developed in half of 20th century later on.
+
+COVID-19:-In the covid-19 pandemic " is an ongoing  pandemic of Corona virus disease 2019 caused by Servere Acuate Respiratory syndrome CORONA VIRUS 
+        (SARS COV -2) it was First identified in December 2019 in " WUHAN IN CHINA "  The World Health Orgnization declared the out break a public 
+        emergency of International concern in January 2020 and a Pandemic in March  2021 As of 17 January  2021 more than 94.5  Million cases have 
+        been conifirmed with more than 2.02 Million deaths are haapen due to COVID-19 ,
+        for control the pandamic we have to use COVID SEVA BOTS.
+
+
+
+
+IMPORTANTS:-* THE mjor importants of covid bot is To Reduce the Work of the DOCTOR And NURSES.
+            * It will helps in the Treatment of Infected Persons So,the DOCTORS AND OTHER MEDICAL Faculty can't be infected to Corona Virus .
+            * It will reduce the Time and Risk To Corona Warriors.
+            It will Also Used in Snitization.
+              
+           
+
+
+
+t
+
+
+
+
+
+ 
+
+        

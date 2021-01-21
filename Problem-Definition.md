@@ -11,10 +11,9 @@
 |5| How many times it must be able to dispense| it must be able to dispense several times | Function|
 |6|what should be the size of the machine| 2 feet| constrain |
 |7|what should be the budget| the budget should be 6000 rupees |constrain|
-|8|display the number of times it has dispensed the sanitizer| yes it should |function|
-|9|should it be stable | yes it should be stable| objective|
-|10|HOW would you detect when there is little amount of sanitizer left in tank|it should give us some notification| function|
-|11|It should be able to dispense the medicines to the patients at regular interval of time  | Function|
+|8|should it be stable | yes it should be stable| objective|
+|9|HOW would you detect when there is little amount of sanitizer left in tank|it should give us some notification| function|
+|10|It should be able to dispense the medicines to the patients at regular interval of time  | Function|
 # The Basic survey and Requirements 
 |Sl.No| Observation from surveys |Requirements|
 |1|weight of the machine| it should be easy to carry|

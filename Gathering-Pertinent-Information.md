@@ -1,6 +1,7 @@
-# NEED STATEMENT.
+# NEED STATEMENT
 
-## COVID SEVA BOT:-
+
+## COVID SEVA BOT:- RK innovations PVT LTD co, a startup based at KLE teach park is designing a low cost innovative bot that could be used for varios essential function related to COVID situation like temperature detecting-display at the entrance of every school of our university,or spraying sanitizer etc. It is encouraging students to desigh a unique bot that could do multiple functions.
 ### INTRODUCTION: BOT MEANS (short for"ROBOT") is an automated program that runs over the internet some bots run automatically while others only excute commands when they recive specific input but some common examples are,
              1] Web crawlers
              2] chat room bots 

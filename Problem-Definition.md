@@ -14,6 +14,7 @@
 |8|display the number of times it has dispensed the sanitizer| yes it should |function|
 |9|should it be stable | yes it should be stable| objective|
 |10|HOW would you detect when there is little amount of sanitizer left in tank|it should give us some notification| function|
+|11|It should be able to dispense the medicines to the patients at regular interval of time  | Function|
 # The Basic survey and Requirements 
 |Sl.No| Observation from surveys |Requirements|
 |1|weight of the machine| it should be easy to carry|
@@ -36,5 +37,6 @@
 |2|Give signal when its about to dispense|
 |3|Display the number of times it has dispensed the sanitizer|
 |4|Give the notification when there is little amount of sanitizer left in tank|
+|5|It should be able to dispense the medicine to the particular patient at the regular interval of time.|
 # Problem definition 
-## Design a hand sanitizer dispensing machine which should be portable and should be stable and reliable. The sanitizer machine should able to dispense the sanitizer several times and it must dispense specific amount of sanitizer at a time. The tank capacity of machine should be 1 litre and size should be 2 feet. The machine should be built within the minimum budget of 6000 rupees. The main function of the machine is to dispense the sanitizer and it should be able to send some signal when it is about to dispense the sanitizer. At the end of the day it should display how many times it has dispensed the sanitizer. Machine should give the notification when there is little amount of sanitizer left in the tank.
+## Design a bot which should be able to dispense hand sanitizer and should be able to dispense medicine to a patient at regular interval of time  which should be portable and should be stable and reliable. The sanitizer machine should able to dispense the sanitizer several times and it must dispense specific amount of sanitizer at a time. The tank capacity of machine should be 1 litre  and size should be 2 feet. The machine should be built within the minimum budget of 6000 rupees. The main function of the machine is to dispense the sanitizer and it should be able to send some signal when it is about to dispense the sanitizer. At the end of the day it should display how many times it has dispensed the sanitizer. Machine should give the notification when there is little amount of sanitizer left in the tank .

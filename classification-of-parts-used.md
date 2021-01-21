@@ -10,4 +10,4 @@
 |7|IR-Proximity sensor|
  |8|-------------------|Transparent pipe|
 |9|--------------------|sanitizer bottle|
-# Image of sanitizer dispenser 
+ 

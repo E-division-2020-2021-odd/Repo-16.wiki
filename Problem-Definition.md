@@ -16,22 +16,27 @@
 |10|It should be able to dispense the medicines to the patients at regular interval of time  | Function|
 # The Basic survey and Requirements 
 |Sl.No|Observation from surveys |Requirements|
+|-----|-------------------------|------------|
 |1|weight of the machine |it should be easy to carry|
 |2|No.of operations |It should work minimum for 10 hours|
 |3|cost |machine should be built with minimum cost of 6000|
 # Identifying clients objective 
 |Sl no|Objective |
+|-----|----------|
 |1|It should be portable |
 |2|It should be stable |
 |3|It should be reliable |
 |4|It should be able to dispense many times |
 # Identifying clients constrains 
 |sl.no|constrains|
+|-----|----------|
 |1|It must dispense specific amount of sanitizer|
 |2|It must be able to store 1 litre of sanitizer|
 |3|the size of the machine should be 2 feet|
 |4|It should be built within 6000 Rupees|
 # Establish Function
+|sl.no| Functions|
+|-----|----------|
 |1|Dispense the sanitizer|
 |2|Give signal when its about to dispense|
 |3|Display the number of times it has dispensed the sanitizer|

@@ -25,9 +25,12 @@ IMPORTANTS:-* THE mjor importants of covid bot is To Reduce the Work of the DOCT
             * It will helps in the Treatment of Infected Persons So,the DOCTORS AND OTHER MEDICAL Faculty can't be infected to Corona Virus .
             * It will reduce the Time and Risk To Corona Warriors.
             It will Also be used in the sanitization 
-              
+    # Existing sokutions          
            
-
+There are many existing sanitizers wherein we require to touch the sanitizer bottle by our hand but this will not serve our purpose of washing hands as everyone touches the bottle physically and there is alot of risk involved by doing so .To reduce the risk of contamination we use the automatic and contact less sanitizer dispensing machine which reduces the risk of transmission of the novel corona virus
+Mechanism
+when washing hands the users hands are placed under the nozzle and before the sensor.
+The activated sensor will further activate a pump that dispenses a premeasured amount of soap from nozzle.
 
 
 t

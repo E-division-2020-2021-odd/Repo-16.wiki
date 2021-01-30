@@ -1,8 +1,8 @@
 # NEED STATEMENT
 
 
-## COVID SEVA BOT:- RK innovations PVT LTD co, a startup based at KLE teach park is designing a low cost innovative bot that could be used for varios essential function related to COVID situation like temperature detecting-display at the entrance of every school of our university,or spraying sanitizer etc. It is encouraging students to desigh a unique bot that could do multiple functions.
-### INTRODUCTION: BOT MEANS (short for"ROBOT") is an automated program that runs over the internet some bots run automatically while others only excute commands when they recive specific input but some common examples are,
+## COVID SEVA BOT:- RK innovations PVT LTD co, a startup based at KLE teach park is designing a low cost innovative bot that could be used for various essential function related to COVID situation like temperature detecting-display at the entrance of every school of our university,or spraying sanitizer etc. It is encouraging students to design a unique bot that could do multiple functions.
+### INTRODUCTION: BOT MEANS (short for"ROBOT") is an automated program that runs over the internet some bots run automatically while others only exicute commands when they receive specific input but some common examples are,
              1] Web crawlers
              2] chat room bots 
              3] Malicious bots
@@ -25,7 +25,8 @@ IMPORTANTS:-* THE mjor importants of covid bot is To Reduce the Work of the DOCT
             * It will helps in the Treatment of Infected Persons So,the DOCTORS AND OTHER MEDICAL Faculty can't be infected to Corona Virus .
             * It will reduce the Time and Risk To Corona Warriors.
             It will Also be used in the sanitization 
-    # Existing sokutions          
+   
+# EXISTING SOLUTION         
            
 There are many existing sanitizers wherein we require to touch the sanitizer bottle by our hand but this will not serve our purpose of washing hands as everyone touches the bottle physically and there is alot of risk involved by doing so .To reduce the risk of contamination we use the automatic and contact less sanitizer dispensing machine which reduces the risk of transmission of the novel corona virus
 Mechanism

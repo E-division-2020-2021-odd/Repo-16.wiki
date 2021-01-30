@@ -24,7 +24,7 @@ COVID-19:-In the covid-19 pandemic " is an ongoing  pandemic of Corona virus dis
 IMPORTANTS:-* THE mjor importants of covid bot is To Reduce the Work of the DOCTOR And NURSES.
             * It will helps in the Treatment of Infected Persons So,the DOCTORS AND OTHER MEDICAL Faculty can't be infected to Corona Virus .
             * It will reduce the Time and Risk To Corona Warriors.
-            It will Also Used in Snitization.
+            It will Also be used in the sanitization 
               
            
 

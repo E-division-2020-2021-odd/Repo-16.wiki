@@ -34,6 +34,17 @@ when washing hands the users hands are placed under the nozzle and before the se
 The activated sensor will further activate a pump that dispenses a premeasured amount of soap from nozzle.
 
 
+# PARTS AND MATERIALS USED
+### Plastic cardboard
+### Mini switch
+### Transparent pipe
+### 1k ohm resistor
+### 5 volts battery
+### Arduino
+### DC-motor
+### IR Proximity sensor
+### USB cable
+### Single strand wires
 
 
 

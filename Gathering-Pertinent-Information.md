@@ -50,7 +50,7 @@ The activated sensor will further activate a pump that dispenses a premeasured a
 
 
 
-
+## Classification of parts used
  
 |sl.no|	Electronics|	Mechanical|
 |-----|------------|--------------|

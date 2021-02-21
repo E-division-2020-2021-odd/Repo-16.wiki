@@ -9,7 +9,7 @@
 |6| Micro-Controller| Arduino Mega | Mega 2560|1|-|
 |7|IR-Sensor|-|HW 201|2|-|
 |8|Battery|-|9v|1|-|
-|9|Relay|-|-|2|-|
+|9|Relay|-|-|4|-|
 |10| Wheels|Rubber|-|4|-|
 |11|Switch Buttons|-|-|1|-|
 |12| LCD Display|-|-|1|-|

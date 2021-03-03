@@ -15,3 +15,8 @@
 
 
 ![circuit diagram 1](https://github.com/E-division-2020-2021-odd/Repo-16/blob/main/circuit%20diagram%202.PNG)
+
+
+
+
+![circuit diagram 2](https://github.com/E-division-2020-2021-odd/Repo-16/blob/main/circuit%20diagram.PNG)

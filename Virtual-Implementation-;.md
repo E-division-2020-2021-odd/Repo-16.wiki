@@ -10,3 +10,8 @@
 
 
 ![flowchart](https://github.com/E-division-2020-2021-odd/Repo-16/blob/main/FLOW%20CHART%20FINAL.png)
+
+
+
+
+![circuit diagram 1](https://github.com/E-division-2020-2021-odd/Repo-16/blob/main/circuit%20diagram%202.PNG)

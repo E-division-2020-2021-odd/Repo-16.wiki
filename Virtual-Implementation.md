@@ -14,3 +14,4 @@
 |11|Switch Buttons|-|-|1|-|
 |12| LCD Display|-|-|1|-|
 |13| Led light|-|-|1|-|
+

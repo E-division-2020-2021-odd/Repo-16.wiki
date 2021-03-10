@@ -14,4 +14,5 @@
 |11|Switch Buttons|-|-|1|-|
 |12| LCD Display|-|-|1|-|
 |13| Led light|-|-|1|-|
-
+# The Final Model
+![](https://github.com/E-division-2020-2021-odd/Repo-16/blob/main/final%20assembly.PNG?raw=true)

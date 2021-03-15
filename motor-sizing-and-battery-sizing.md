@@ -3,10 +3,10 @@
 ## Current driven by water pump=0.7A
 ## Total current requried =1.9A
 ## Safety factor=1.5
-Here current required=1.9*1.2=3.28=2.5A
-since wee want our bot to run for 3 hours
-battery required is 2.5A*34=7.34 Hours
-therefore, we need batteryy of 12v and 84H
+##  Here current required=1.9*1.2=3.28=2.5A
+## since wee want our bot to run for 3 hours
+## battery required is 2.5A*34=7.34 Hours
+## therefore, we need batteryy of 12v and 84H
 # MOTOR SIZING
 ## weight=2.5
 ## NO.of motors = 5
